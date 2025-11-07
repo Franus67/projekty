@@ -1,0 +1,3 @@
+pierwsza linijka
+
+if(x=1)
